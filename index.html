@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d1635">
+  <title>عجلة أصحى</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wheel-page">
+    <section class="wheel-game" aria-labelledby="wheel-title">
+      <h1 id="wheel-title" class="sr-only">عجلة أصحى</h1>
+
+      <div class="wheel-stage" aria-label="عجلة أصحى">
+        <div class="wheel-pointer" aria-hidden="true"></div>
+        <div class="wheel-disc" id="challengeWheel" role="img" aria-label="عجلة تحتوي على ست نتائج: هدية، محاولة ثانية، راحت عليك، تحدي الهاتف، تحدي تيك توك، وتحدي الإشعارات.">
+          <span class="wheel-label" style="--angle:30deg"><b>🎁</b>بالبركة</span>
+          <span class="wheel-label" style="--angle:90deg"><b>🔄</b>حاول مرة</span>
+          <span class="wheel-label" style="--angle:150deg"><b>😴</b>راحت عليك</span>
+          <span class="wheel-label" style="--angle:210deg"><b>📱</b>ربع ساعة</span>
+          <span class="wheel-label" style="--angle:270deg"><b>📵</b>تيك توك</span>
+          <span class="wheel-label" style="--angle:330deg"><b>🔕</b>إشعارات</span>
+          <span class="wheel-center" aria-hidden="true">أصحى</span>
+        </div>
+      </div>
+
+      <div class="wheel-controls">
+        <button type="button" class="spin-wheel-btn" id="spinWheelBtn" aria-label="لف عجلة أصحى">
+          <span aria-hidden="true">☀️</span>
+          لف العجلة
+        </button>
+      </div>
+
+      <div class="wheel-result" id="wheelResult" aria-live="polite" aria-atomic="true">
+        <div class="wheel-result-icon" aria-hidden="true">✨</div>
+        <p class="wheel-result-eyebrow">عجلة أصحى</p>
+        <h2 class="wheel-result-title">لف العجلة</h2>
+        <p class="wheel-result-text">شوف شنو طلع لك!</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
